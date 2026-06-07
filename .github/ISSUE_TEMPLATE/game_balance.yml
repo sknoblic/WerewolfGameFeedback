@@ -1,0 +1,58 @@
+﻿name: Spielbalance Feedback
+description: Gib Feedback zu Rollen, Fraktionen, Rundenlänge oder Fairness
+title: "[Balance]: "
+labels: ["balance"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für dein Feedback zur Spielbalance! Bitte beschreibe möglichst konkret, was sich unfair, zu stark, zu schwach oder unausgeglichen anfühlt.
+
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Worum geht es?
+      options:
+        - Rolle zu stark
+        - Rolle zu schwach
+        - Fraktion zu stark
+        - Fraktion zu schwach
+        - Rundenlänge
+        - Spieleranzahl
+        - Abstimmung / Verbannung
+        - Mondphase / Nachtaktionen
+        - Sonstiges
+    validations:
+      required: true
+
+  - type: textarea
+    id: observation
+    attributes:
+      label: Was ist dir aufgefallen?
+      placeholder: "Beispiel: Die Nachtwölfe gewinnen bei 5 Spielern fast immer zu schnell."
+    validations:
+      required: true
+
+  - type: input
+    id: player-count
+    attributes:
+      label: Spieleranzahl
+      placeholder: "Beispiel: 5 Spieler, 7 Spieler, 10 Spieler"
+    validations:
+      required: false
+
+  - type: textarea
+    id: roles
+    attributes:
+      label: Welche Rollen waren im Spiel?
+      placeholder: "Beispiel: 2 Nachtwölfe, 1 Orakel, 1 Alchemistin, 4 Siedler"
+    validations:
+      required: false
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Verbesserungsvorschlag
+      placeholder: "Beispiel: Bei 5 Spielern nur einen Nachtwolf verwenden oder das Orakel abschwächen."
+    validations:
+      required: false

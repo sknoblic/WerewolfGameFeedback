@@ -1,0 +1,60 @@
+﻿name: Feature vorschlagen
+description: Schlage eine neue Funktion oder Verbesserung vor
+title: "[Feature]: "
+labels: ["feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deine Idee! Bitte beschreibe, welchen Mehrwert das Feature für das Spiel hätte.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Welches Problem oder welcher Wunsch steckt dahinter?
+      placeholder: "Beispiel: Spieler erkennen aktuell nicht klar, wann sie am Zug sind."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Gewünschte Lösung
+      placeholder: "Beispiel: Aktive Spieler sollen deutlich hervorgehoben werden."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Bereich
+      options:
+        - Lobby / Spielbeitritt
+        - Rollen / Fähigkeiten
+        - Spielablauf
+        - UI / Design
+        - Sound / Atmosphäre
+        - Moderation / Chronist
+        - Einstellungen
+        - Sonstiges
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Wie wichtig ist dir das?
+      options:
+        - Schön zu haben
+        - Wichtig
+        - Sehr wichtig
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative Ideen
+      placeholder: "Gibt es andere mögliche Lösungen?"
+    validations:
+      required: false

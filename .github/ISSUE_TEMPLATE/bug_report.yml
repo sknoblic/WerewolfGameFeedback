@@ -1,0 +1,71 @@
+﻿name: Bug melden
+description: Melde einen Fehler im Spiel
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Melden! Bitte beschreibe den Fehler so, dass er nachvollziehbar ist.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: Was ist passiert?
+      description: Beschreibe den Fehler kurz und konkret.
+      placeholder: "Beispiel: Nach dem Start der Mondphase bleibt der Bildschirm leer."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Was hättest du erwartet?
+      placeholder: "Beispiel: Die aktive Rolle sollte eine Auswahl angezeigt bekommen."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Schritte zur Reproduktion
+      description: Wie kann man den Fehler nachstellen?
+      placeholder: |
+        1. Neue Runde erstellen
+        2. Mit 4 Spielern beitreten
+        3. Spiel starten
+        4. Mondphase abwarten
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Bereich
+      options:
+        - Lobby / Spielbeitritt
+        - Rollenverteilung
+        - Mondphase / Nachtphase
+        - Ratsphase / Abstimmung
+        - Spielende / Gewinner
+        - Oberfläche / Darstellung
+        - Verbindung / Multiplayer
+        - Sonstiges
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Gerät / Browser
+      placeholder: "Beispiel: Windows 11 + Chrome, iPhone + Safari, Android + Chrome"
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot oder Fehlermeldung
+      description: Falls vorhanden, Screenshot oder Fehlermeldung einfügen.
+    validations:
+      required: false
